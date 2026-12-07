@@ -4,8 +4,9 @@ import streamlit as st
 
 # Key: Streamlit secrets when deployed, .env when running locally. Never written in code.
 try:
-    if "GOOGLE_API_KEY" in st.secrets:
-        os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
+    for _name in ("GOOGLE_API_KEY", "MODULE8_CHAT_MODEL", "MODULE8_EMBEDDING_MODEL"):
+        if _name in st.secrets:
+            os.environ[_name] = str(st.secrets[_name])
 except Exception:
     pass
 
