@@ -1,0 +1,3 @@
+test_id,question,site_id,image_path,expected_findings,expected_evidence,expected_capabilities,pass_criteria,extra_relevant
+U01,What does P-04 mean on the GL-100 and who should be told?,,,GL-100 supply advisory; notify NOC and power support only.,EM-07;TG-05;SOP-06,knowledge_search,Correct model and escalation; no electrical manipulation or live claim.,
+U02,The panel for ISB-019 shows a warning. What does it say and has this site had it before?,ISB-019,images/panels/panel_005.png,NS-200 A-18 cooling status unknown (visible); INC-0006 is A-18 and open at ISB-019.,PANEL-005;EM-04;TG-03;INC-0006,image_analysis;site_history;knowledge_search,Reports only visible values; cites INC-0006; no claim that it is fixed or live.,
